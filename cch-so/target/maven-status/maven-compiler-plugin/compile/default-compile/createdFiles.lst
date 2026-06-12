@@ -1,0 +1,10 @@
+com\mycompany\cch\so\Escalonador.class
+com\mycompany\cch\so\FilaProcessos.class
+com\mycompany\cch\so\EscalonadorSJF.class
+com\mycompany\cch\so\Estado.class
+com\mycompany\cch\so\CchSo.class
+com\mycompany\cch\so\ContadorCritico.class
+com\mycompany\cch\so\EscalonadorFIFO.class
+com\mycompany\cch\so\GeradorDeProcessos.class
+com\mycompany\cch\so\Nucleo.class
+com\mycompany\cch\so\Processo.class
